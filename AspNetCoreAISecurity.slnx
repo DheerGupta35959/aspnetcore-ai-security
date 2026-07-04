@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="AspNetCoreAISecurity.Api/AspNetCoreAISecurity.Api.csproj" />
+  <Project Path="AspNetCoreAISecurity.Application/AspNetCoreAISecurity.Application.csproj" />
+  <Project Path="AspNetCoreAISecurity.Domain/AspNetCoreAISecurity.Domain.csproj" />
+  <Project Path="AspNetCoreAISecurity.Infrastructure/AspNetCoreAISecurity.Infrastructure.csproj" />
+  <Project Path="AspNetCoreAISecurity.Observability/AspNetCoreAISecurity.Observability.csproj" />
+  <Project Path="AspNetCoreAISecurity.Providers/AspNetCoreAISecurity.Providers.csproj" />
+  <Project Path="AspNetCoreAISecurity.Security/AspNetCoreAISecurity.Security.csproj" />
+  <Project Path="AspNetCoreAISecurity.Tests/AspNetCoreAISecurity.Tests.csproj" />
+</Solution>
